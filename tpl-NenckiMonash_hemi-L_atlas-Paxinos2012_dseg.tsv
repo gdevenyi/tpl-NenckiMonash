@@ -1,0 +1,117 @@
+index	name	abbreviation	color
+1	areas 1 and 2 of cortex	A1-2	#bde93b
+2	area 10 of cortex	A10	#ff6d3b
+3	area 11 of cortex	A11	#e9bf3b
+4	area 13 of cortex lateral part	A13L	#e9cf76
+5	area 13 of cortex medial part	A13M	#ffc700
+6	area 13a of cortex	A13a	#d4a800
+7	area 13b of cortex	A13b	#e9bc00
+8	area 14 of cortex caudal part	A14C	#e99400
+9	area 14 of cortex rostral part	A14R	#e9b759
+10	area 19 of cortex dorsointermediate part	A19DI	#d1ff85
+11	area 19 of cortex medial part	A19M	#93ef00
+12	area 23 of cortex ventral part	A23V	#ffe73b
+13	area 23a of cortex	A23a	#fff6b2
+14	area 23b of cortex	A23b	#efdc3b
+15	area 23c of cortex	A23c	#dfd576
+16	area 24a of cortex	A24a	#ffb3b2
+17	area 24b of cortex	A24b	#df0800
+18	area 24c of cortex	A24c	#ff6359
+19	area 24d of cortex	A24d	#ff1600
+20	area 25 of cortex	A25	#ffe6b2
+21	area 29a-c of cortex	A29a-c	#dfd13b
+22	area 29d of cortex	A29d	#efe676
+23	area 30 of cortex	A30	#ffef00
+24	area 31 of cortex	A31	#fff876
+25	area 32 of cortex	A32	#ffb100
+26	area 32 of cortex ventral part	A32V	#ffcf59
+27	area 35 of cortex	A35	#4ed400
+28	area 36 of cortex	A36	#a0e976
+29	area 3a of cortex (somatosensory)	A3a	#caff3b
+30	area 3b of cortex (somatosensory)	A3b	#d8ff76
+31	area 45 of cortex	A45	#72e900
+32	area 46 of cortex dorsal part	A46D	#e99676
+33	area 46 of cortex ventral part	A46V	#ff9d76
+34	area 47 (old 12) of cortex lateral part	A47L	#d6ffb2
+35	area 47 (old 12) of cortex medial part	A47M	#73ff00
+36	area 47 (old 12) of cortex orbital part	A47O	#a0ff59
+37	area 4 of cortex parts a and b (primary motor)	A4ab	#edff76
+38	area 4 of cortex part c (primary motor)	A4c	#c8e900
+39	area 6 of cortex dorsocaudal part	A6DC	#e0ff3b
+40	area 6 of cortex dorsorostral part	A6DR	#b0d400
+41	area 6 of cortex medial (supplementary motor) part	A6M	#d0ff00
+42	area 6 of cortex ventral part a	A6Va	#c8e93b
+43	area 6 of cortex ventral part b	A6Vb	#efffb2
+44	area 8 of cortex caudal part	A8C	#d0e976
+45	area 8a of cortex dorsal part	A8aD	#e96f3b
+46	area 8a of cortex ventral par	A8aV	#ffcab2
+47	area 8b of cortex	A8b	#ff5300
+48	area 9 of cortex	A9	#e95000
+50	agranular insular cortex	AI	#e95900
+51	anterior intraparietal area of cortex	AIP	#feff76
+52	amygdalopiriform transition area	APir	#00ff26
+54	auditory cortex primary area	AuA1	#df1c00
+55	auditory cortex anterolateral area	AuAL	#ef472c
+56	auditory cortex caudolateral area	AuCL	#ef6e59
+57	auditory cortex caudomedial area	AuCM	#ef2300
+58	auditory cortex caudal parabelt area	AuCPB	#ff4d2c
+59	auditory cortex middle lateral area	AuML	#ff2900
+60	auditory cortex rostral area	AuR	#df7059
+61	auditory cortex rostromedial area	AuRM	#df9585
+62	auditory cortex rostral parabelt	AuRPB	#cf4a2c
+63	auditory cortex rostrotemporal	AuRT	#ff7959
+64	auditory cortex rostrotemporal lateral area	AuRTL	#ef9a85
+65	auditory cortex rostrotemporal medial area	AuRTM	#cf2b00
+67	dysgranular insular cortex	DI	#e9a476
+70	entorhinal cortex	Ent	#50e900
+71	fundus of superior temporal sulcus area of cortex	FST	#99df2c
+72	granular insular cortex	GI	#d45600
+73	gustatory cortex	Gu	#ffdb3b
+75	insular proisocortex	IPro	#ffd2b2
+76	lateral intraparietal area of cortex	LIP	#dddf76
+79	medial intraparietal area of cortex	MIP	#eaef3b
+81	medial superior temporal area of cortex	MST	#a9df59
+83	orbital periallocortex	OPAl	#ffe876
+84	orbital proisocortex	OPro	#fff3b2
+85	occipito-parietal transitional area of cortex	OPt	#e6ef00
+87	parietal area PE	PE	#e9ef76
+88	parietal area PE caudal part	PEC	#d2df00
+89	parietal area PF (cortex)	PF	#d4df3b
+90	parietal area PFG (cortex)	PFG	#f0ff3b
+91	parietal area PG	PG	#f8ffb2
+92	parietal area PG medial part (cortex)	PGM	#dfd600
+93	parietal areas PGa and IPa (fundus of superior temporal ventral area)	PGa-IPa	#ff9e3b
+96	parainsular cortex lateral part	PaIL	#ff6e00
+97	parainsular cortex medial part	PaIM	#ffb376
+100	piriform cortex	Pir	#00ffa5
+103	proisocortical motor region (precentral opercular cortex)	ProM	#94e959
+104	prostriate area	ProSt	#efe700
+105	retroinsular area (cortex)	ReI	#e98b3b
+106	secondary somatosensory cortex external part	S2E	#e8ffb2
+107	secondary somatosensory cortex internal part	S2I	#c5e976
+108	secondary somatosensory cortex parietal rostral area	S2PR	#9de900
+109	secondary somatosensory cortex parietal ventral area	S2PV	#a7ff00
+111	superior temporal rostral area (cortex)	STR	#ff9f85
+112	temporal area TE1 (inferior temporal cortex)	TE1	#e9963b
+113	temporal area TE2 (inferior temporal cortex)	TE2	#e9b476
+114	temporal area TE3 (inferior temporal cortex)	TE3	#e98000
+115	temporal area TE occipital part	TEO	#ffddb2
+116	temporal area TF	TF	#cbffb2
+117	temporal area TF occipital part	TFO	#51ff00
+118	temporal area TH	TH	#71e93b
+119	temporal area TL	TL	#75ff3b
+120	temporal area TL occipital part	TLO	#9dff76
+121	temporo-parieto-occipital association area (superior temporal polysensory cortex)	TPO	#ffc576
+122	temporopolar proisocortex	TPPro	#ff9700
+123	temporal proisocortex	TPro	#ff973b
+124	temporoparietal transitional area	TPt	#df542c
+126	primary visual cortex	V1	#bbff59
+127	visual area 2	V2	#c3ef85
+128	visual area 3 (ventrolateral posterior area)	V3	#80df00
+129	visual area 3A (dorsoanterior area)	V3A	#a4ff2c
+130	visual area 4 (ventrolatereral anterior area)	V4	#8eff00
+131	visual area 4 transitional part (middle temporal crescent)	V4T	#98ef2c
+132	visual area 5 (middle temporal area)	V5	#b6df85
+133	visual area 6 (dorsomedial area)	V6	#a9ef59
+134	visual area 6A (posterior parietal medial area)	V6A	#6dcf00
+135	ventral intraparietal area of cortex	VIP	#e6ff00

@@ -1,0 +1,53 @@
+{
+  "Authors": [
+    "Majka P",
+    "Bednarek S",
+    "Chan JM",
+    "Jermakow N",
+    "Liu C",
+    "Saworska G",
+    "Worthy KH",
+    "Silva AC",
+    "Wójcik DK",
+    "Rosa MG"
+  ],
+  "BIDSVersion": "1.11.0",
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "Funding": [
+    "NHMRC APP1122220",
+    "NCN 2019/35/D/NZ4/03031",
+    "NCBR ERA-NET-NEURON/17/2017",
+    "ARC CE140100007"
+  ],
+  "Identifier": "NenckiMonash",
+  "License": "CC-BY-SA-4.0",
+  "Name": "Nencki-Monash Template of the Marmoset Cortex",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2020.117625",
+    "https://doi.org/10.1038/s41593-019-0575-0",
+    "https://www.marmosetbrain.org/nencki_monash_template"
+  ],
+  "Species": "Callithrix jacchus",
+  "TemplateFlowVersion": "2.0.0",
+  "res": {
+    "1": {
+      "zooms": [
+        0.048889,
+        0.049289,
+        0.048998
+      ],
+      "shape": [
+        405,
+        699,
+        449
+      ],
+      "origin": [
+        -16.395555,
+        -13.201917,
+        -2.2355
+      ]
+    }
+  }
+}

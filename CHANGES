@@ -1,0 +1,11 @@
+2.0.0 2026-12-14
+  - Initial TemplateFlow 2.0 curation of the Nencki-Monash marmoset cortical template
+    (`tpl-NenckiMonash`, addressing templateflow/templateflow#124).
+  - Reoriented all 50 um left-hemisphere volumes from LPI to canonical RAS+ (sform=qform=5, mm).
+  - Added co-registered Liu et al. (2020) FA and MD templates (zero-preserving scaled int16),
+    derived brain and cortical GM masks (uint8), 116-area Paxinos2012 maximum-probability
+    parcellation (int16 volume + INT32 GIFTI label surface + BIDS TSV), all 116 per-area
+    probability maps (lossless uint8 with scl_slope=0.01), midthickness and flat GIFTI
+    surfaces, and cortical thickness (.shape.gii).
+  - Licensed combined distribution under CC-BY-SA-4.0 (honoring embedded CC-BY-SA-4.0 on
+    probability_maps.zip and surfaces.zip alongside CC-BY-4.0 on main_template_files.zip).
